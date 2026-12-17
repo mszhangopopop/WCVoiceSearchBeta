@@ -1,0 +1,9 @@
+Package: com.wcvoicesearchbeta.tweak
+Name: WCVoiceSearchBeta
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Native enablement of WeChat home search-box long-press voice (beta feature 19 only)
+Maintainer: iosdump
+Author: iosdump
+Section: Tweaks
+Depends: mobilesubstrate | ellekit
